@@ -1,0 +1,49 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "send-email"
+      },
+      "id": "1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [200, 200],
+      "webhookId": "send-email"
+    },
+    {
+      "parameters": {
+        "fromEmail": "rinkuraj141@gmail.com",
+        "toEmail": "dograshaurya@gmail.com",
+        "subject": "New Webhook Data Received",
+        "text": "Webhook triggered. Here's the data:\n{{$json | json}}"
+      },
+      "id": "2",
+      "name": "Send Email",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [500, 200],
+      "credentials": {
+        "smtp": "smtp.gmail.com"
+      }
+    }
+  ],
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Send Email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {},
+  "name": "Webhook → Email",
+  "tags": ["Webhook", "Email"]
+}
