@@ -18,7 +18,7 @@
         "resource": "message",
         "operation": "post",
         "channel": "#general",
-        "text": "New GitHub issue created:\n*{{$json.body.issue.title}}*\nLink: {{$json.body.issue.html_url}}"
+        "text": "New GitHub issue created:\n*{{$json[\"body\"][\"issue\"][\"title\"]}}*\nLink: {{$json[\"body\"][\"issue\"][\"html_url\"]}}"
       },
       "id": "2",
       "name": "Send to Slack",
