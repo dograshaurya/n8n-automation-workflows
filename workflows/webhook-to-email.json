@@ -23,10 +23,7 @@
       "name": "Send Email",
       "type": "n8n-nodes-base.emailSend",
       "typeVersion": 1,
-      "position": [500, 200],
-      "credentials": {
-        "smtp": "smtp.gmail.com"
-      }
+      "position": [500, 200]
     }
   ],
   "connections": {

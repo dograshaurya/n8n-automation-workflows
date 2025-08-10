@@ -1,4 +1,5 @@
 {
+  "name": "GitHub Issue → Slack",
   "nodes": [
     {
       "parameters": {
@@ -24,9 +25,7 @@
       "type": "n8n-nodes-base.slack",
       "typeVersion": 1,
       "position": [500, 300],
-      "credentials": {
-        "slackApi": "xoxb-9325487565139-9331937002742-r7HTI1ra2z6O0BFRvR0BHV62"
-      }
+      "credentials": {}
     }
   ],
   "connections": {
@@ -44,6 +43,5 @@
   },
   "active": false,
   "settings": {},
-  "name": "GitHub Issue → Slack",
   "tags": ["GitHub", "Slack"]
 }
